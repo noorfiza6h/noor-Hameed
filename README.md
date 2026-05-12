@@ -1,11 +1,11 @@
 # noor-Hameed
-# Noorsita Digital Portfolio
+# Noor Fiza Digital Portfolio
 
 Welcome to the official portfolio website of **Noorsita**, a professional digital expert offering creative, technical, and business-focused IT services.
 
-## About Noorsita
+## About NoorFiza
 
-Noorsita is a skilled digital professional with expertise in SEO, digital marketing, video editing, front-end development, e-commerce solutions, e-payment support, and modern IT services. This portfolio website is designed to showcase professional skills, services, projects, and digital expertise.
+NoorFiza is a skilled digital professional with expertise in SEO, digital marketing, video editing, front-end development, e-commerce solutions, e-payment support, and modern IT services. This portfolio website is designed to showcase professional skills, services, projects, and digital expertise.
 
 ## Services
 
